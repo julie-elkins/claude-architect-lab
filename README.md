@@ -27,6 +27,20 @@ The path is designed so you can begin with `GUIDE.md` without understanding this
 repository's folder structure. The individual lesson files remain the editable source;
 the guide is the learner-facing reading path assembled from them.
 
+## 🔎 Search before authoring
+
+A **searchable authoring corpus** is a private or approved repository of
+previous lessons, labs, examples, rubrics, diagrams, source records, and
+trainer notes. Before creating a new lesson or lab, search the [Course Authoring
+Corpus](https://github.com/julie-elkins/course-authoring-corpus) if you have
+approved access, then search the approved organization repository or
+learning-content library.
+
+Reuse only material cleared for the intended audience. Record the original
+source, owner, revision, license, and changes, then re-check the source,
+technical behavior, learner fit, and accessibility. Do not copy private or
+unpublished material into this public repository.
+
 ## What makes it different: it is built to catch itself being wrong
 
 Study material goes stale silently. A page gets reworded, a flag gets renamed, a version
